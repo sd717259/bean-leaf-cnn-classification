@@ -1,0 +1,3 @@
+input_size,selected_epoch,correct,test_images,accuracy,macro_f1
+96 x 96,20,91,128,0.7109375,0.7076501402877113
+160 x 160,20,94,128,0.734375,0.7300692229913666

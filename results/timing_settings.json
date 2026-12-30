@@ -1,0 +1,13 @@
+{
+  "device": "/CPU:0",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "tensorflow": "2.21.0",
+  "batch_size": 1,
+  "test_images": 128,
+  "passes": 6,
+  "warmup_calls_per_size": 20,
+  "order_seed": 4715,
+  "measurement": "Preloaded float32 tensor to materialized class probabilities",
+  "preprocessing_timed": false,
+  "graph_execution": "tf.function, jit_compile=False"
+}

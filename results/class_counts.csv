@@ -1,0 +1,5 @@
+split,angular_leaf_spot,bean_rust,healthy,total
+train,345,348,341,1034
+validation,44,45,44,133
+test,43,43,42,128
+all,432,436,427,1295
